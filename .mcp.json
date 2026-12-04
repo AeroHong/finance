@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pineforge": {
+      "type": "http",
+      "url": "https://mcp.pineforge.dev/mcp"
+    }
+  }
+}
